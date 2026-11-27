@@ -11,7 +11,7 @@ wheels = [
 ]
 
 [[package]]
-name = "new"
+name = "dsci522-dockerfile-practice"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
